@@ -7,7 +7,7 @@ if (process.argv.length < 3) {
 
 const password = process.argv[2];
 
-const url = `mongodb+srv://mcodex:${password}@cluster0.ryhasey.mongodb.net/noteApp?appName=Cluster0`;
+const url = `mongodb+srv://mcodex:${password}@cluster0.ryhasey.mongodb.net/`;
 
 mongoose.set("strictQuery", false);
 mongoose.connect(url);
